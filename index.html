@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Premium Property Map</title>
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- noUiSlider CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/noUiSlider/15.7.0/nouislider.min.css" />
+    
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <div id="app">
+      <!-- Floating Glassmorphism Sidebar -->
+      <aside id="sidebar" class="glass-panel">
+        <div class="header">
+          <h1>Envi Premium</h1>
+          <p>Next-Gen Property Discovery</p>
+        </div>
+
+        <div class="filter-section">
+          <h3>Marker Display</h3>
+          <div class="radio-group" id="marker-label-toggle">
+            <label><input type="radio" name="marker-label" value="price" checked> <span class="custom-radio"></span> Price</label>
+            <label><input type="radio" name="marker-label" value="developer"> <span class="custom-radio"></span> Developer</label>
+          </div>
+        </div>
+
+        <div class="filter-section">
+          <h3>Property Type</h3>
+          <div class="checkbox-group" id="type-filters">
+            <label><input type="checkbox" value="Home" checked> <span class="custom-checkbox"></span> Home</label>
+            <label><input type="checkbox" value="Townhome" checked> <span class="custom-checkbox"></span> Townhome</label>
+            <label><input type="checkbox" value="Condo" checked> <span class="custom-checkbox"></span> Condo</label>
+          </div>
+        </div>
+
+        <div class="filter-section">
+          <h3>Price Range (MB)</h3>
+          <div class="slider-container">
+            <div id="price-slider"></div>
+            <div class="slider-values">
+              <span id="price-min">0</span>
+              <span id="price-max">50</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="filter-section">
+          <h3>Year Built</h3>
+          <div class="slider-container">
+            <div id="year-slider"></div>
+            <div class="slider-values">
+              <span id="year-min">2018</span>
+              <span id="year-max">2026</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="filter-section">
+          <h3>Developer</h3>
+          <div class="checkbox-group developer-grid" id="developer-filters">
+            <label><input type="checkbox" value="LH" checked> <span class="custom-checkbox lh"></span> LH</label>
+            <label><input type="checkbox" value="PSH" checked> <span class="custom-checkbox psh"></span> PSH</label>
+            <label><input type="checkbox" value="SPALI" checked> <span class="custom-checkbox spali"></span> SPALI</label>
+            <label><input type="checkbox" value="QH" checked> <span class="custom-checkbox qh"></span> QH</label>
+            <label><input type="checkbox" value="SIRI" checked> <span class="custom-checkbox siri"></span> SIRI</label>
+            <label><input type="checkbox" value="AP" checked> <span class="custom-checkbox ap"></span> AP</label>
+            <label><input type="checkbox" value="SC" checked> <span class="custom-checkbox sc"></span> SC</label>
+          </div>
+        </div>
+        
+        <div class="stats">
+          <span id="result-count">0</span> properties found
+        </div>
+        
+        <button id="showUnmappedBtn" class="source-btn" style="width: 100%; border:none; cursor:pointer;">View Unmapped Projects</button>
+      </aside>
+
+      <!-- Map Container -->
+      <main id="map"></main>
+    </div>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <!-- noUiSlider JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/noUiSlider/15.7.0/nouislider.min.js"></script>
+    <div class="data-notice">
+      <strong>Prototype Limitations</strong><br>
+      This is a representative sample (76 properties). Geographic coordinates for newer projects are estimated algorithmically when unmapped. Granular unit pricing is synthesized for demonstration.
+    </div>
+
+    <!-- Unmapped Projects Modal -->
+    <div id="unmappedModal" class="modal-overlay hidden">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2>Unmapped Projects</h2>
+          <button id="closeModalBtn" class="close-btn">&times;</button>
+        </div>
+        <div class="modal-body">
+          <p class="modal-desc">The map server could not locate precise coordinates for these properties. They have been assigned estimated coordinates on the map. Click below to search for their exact locations on Google Maps.</p>
+          <ul id="unmappedList" class="unmapped-list"></ul>
+        </div>
+      </div>
+    </div>
+    
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>

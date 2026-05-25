@@ -1,0 +1,2114 @@
+[
+  {
+    "id": 1,
+    "developer": "AP",
+    "name": "Life Asoke Hype",
+    "type": "Condo",
+    "city": "Bangkok",
+    "price_mb": 3.9,
+    "year": 2018,
+    "lat": 13.7542374,
+    "lon": 100.5628013,
+    "image": "https://picsum.photos/seed/1/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.7542374,100.5628013",
+    "total_units": 291,
+    "unit_types": [
+      {
+        "type": "Studio",
+        "price_mb": 3.9
+      },
+      {
+        "type": "1 Bed / 1 Bath",
+        "price_mb": 5.07
+      },
+      {
+        "type": "2 Bed / 2 Bath",
+        "price_mb": 8.58
+      }
+    ],
+    "is_fallback": false
+  },
+  {
+    "id": 2,
+    "developer": "AP",
+    "name": "Life Ladprao Valley",
+    "type": "Condo",
+    "city": "Bangkok",
+    "price_mb": 4.5,
+    "year": 2025,
+    "lat": 13.8158843,
+    "lon": 100.5628445,
+    "image": "https://picsum.photos/seed/2/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.8158843,100.5628445",
+    "total_units": 689,
+    "unit_types": [
+      {
+        "type": "Studio",
+        "price_mb": 4.5
+      },
+      {
+        "type": "1 Bed / 1 Bath",
+        "price_mb": 5.85
+      },
+      {
+        "type": "2 Bed / 2 Bath",
+        "price_mb": 9.9
+      }
+    ],
+    "is_fallback": false
+  },
+  {
+    "id": 3,
+    "developer": "AP",
+    "name": "Rhythm Ekkamai Estate",
+    "type": "Condo",
+    "city": "Bangkok",
+    "price_mb": 6.5,
+    "year": 2021,
+    "lat": 13.796201781119334,
+    "lon": 100.47283374236278,
+    "image": "https://picsum.photos/seed/3/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.796201781119334,100.47283374236278",
+    "total_units": 305,
+    "unit_types": [
+      {
+        "type": "Studio",
+        "price_mb": 6.5
+      },
+      {
+        "type": "1 Bed / 1 Bath",
+        "price_mb": 8.45
+      },
+      {
+        "type": "2 Bed / 2 Bath",
+        "price_mb": 14.3
+      },
+      {
+        "type": "Penthouse",
+        "price_mb": 29.25
+      }
+    ],
+    "is_fallback": true
+  },
+  {
+    "id": 4,
+    "developer": "AP",
+    "name": "Rhythm Charoennakhon Iconic",
+    "type": "Condo",
+    "city": "Bangkok",
+    "price_mb": 5.0,
+    "year": 2024,
+    "lat": 13.78949840304484,
+    "lon": 100.49264845312598,
+    "image": "https://picsum.photos/seed/4/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.78949840304484,100.49264845312598",
+    "total_units": 573,
+    "unit_types": [
+      {
+        "type": "Studio",
+        "price_mb": 5.0
+      },
+      {
+        "type": "1 Bed / 1 Bath",
+        "price_mb": 6.5
+      },
+      {
+        "type": "2 Bed / 2 Bath",
+        "price_mb": 11.0
+      }
+    ],
+    "is_fallback": true
+  },
+  {
+    "id": 5,
+    "developer": "AP",
+    "name": "Aspire Asoke-Ratchada",
+    "type": "Condo",
+    "city": "Bangkok",
+    "price_mb": 2.5,
+    "year": 2025,
+    "lat": 13.7648948,
+    "lon": 100.560536,
+    "image": "https://picsum.photos/seed/5/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.7648948,100.560536",
+    "total_units": 534,
+    "unit_types": [
+      {
+        "type": "Studio",
+        "price_mb": 2.5
+      },
+      {
+        "type": "1 Bed / 1 Bath",
+        "price_mb": 3.25
+      },
+      {
+        "type": "2 Bed / 2 Bath",
+        "price_mb": 5.5
+      }
+    ],
+    "is_fallback": false
+  },
+  {
+    "id": 6,
+    "developer": "AP",
+    "name": "Aspire Erawan Prime",
+    "type": "Condo",
+    "city": "Samut Prakan",
+    "price_mb": 1.9,
+    "year": 2022,
+    "lat": 13.80755927385635,
+    "lon": 100.67666225048214,
+    "image": "https://picsum.photos/seed/6/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.80755927385635,100.67666225048214",
+    "total_units": 265,
+    "unit_types": [
+      {
+        "type": "Studio",
+        "price_mb": 1.9
+      },
+      {
+        "type": "1 Bed / 1 Bath",
+        "price_mb": 2.47
+      },
+      {
+        "type": "2 Bed / 2 Bath",
+        "price_mb": 4.18
+      }
+    ],
+    "is_fallback": true
+  },
+  {
+    "id": 7,
+    "developer": "AP",
+    "name": "Centro Bangna",
+    "type": "Home",
+    "city": "Samut Prakan",
+    "price_mb": 8.0,
+    "year": 2021,
+    "lat": 13.6306956,
+    "lon": 100.6807526,
+    "image": "https://picsum.photos/seed/7/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.6306956,100.6807526",
+    "total_units": 54,
+    "unit_types": [
+      {
+        "type": "3 Bed / 3 Bath Detached",
+        "price_mb": 8.0
+      },
+      {
+        "type": "4 Bed / 4 Bath Detached",
+        "price_mb": 12.0
+      }
+    ],
+    "is_fallback": false
+  },
+  {
+    "id": 8,
+    "developer": "AP",
+    "name": "Centro Ratchaphruek-Suanpak",
+    "type": "Home",
+    "city": "Nonthaburi",
+    "price_mb": 7.5,
+    "year": 2024,
+    "lat": 13.843216634338797,
+    "lon": 100.50286994113644,
+    "image": "https://picsum.photos/seed/8/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.843216634338797,100.50286994113644",
+    "total_units": 104,
+    "unit_types": [
+      {
+        "type": "3 Bed / 3 Bath Detached",
+        "price_mb": 7.5
+      },
+      {
+        "type": "4 Bed / 4 Bath Detached",
+        "price_mb": 11.25
+      }
+    ],
+    "is_fallback": true
+  },
+  {
+    "id": 9,
+    "developer": "AP",
+    "name": "Pleno Pinklao-Charan",
+    "type": "Townhome",
+    "city": "Bangkok",
+    "price_mb": 3.5,
+    "year": 2018,
+    "lat": 13.712555157325543,
+    "lon": 100.63129634085244,
+    "image": "https://picsum.photos/seed/9/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.712555157325543,100.63129634085244",
+    "total_units": 215,
+    "unit_types": [
+      {
+        "type": "2 Bed / 2 Bath Townhome",
+        "price_mb": 3.5
+      },
+      {
+        "type": "3 Bed / 3 Bath Townhome",
+        "price_mb": 4.9
+      }
+    ],
+    "is_fallback": true
+  },
+  {
+    "id": 10,
+    "developer": "AP",
+    "name": "The City Ratchaphruek-Pinklao",
+    "type": "Home",
+    "city": "Bangkok",
+    "price_mb": 12.0,
+    "year": 2022,
+    "lat": 13.85432889170694,
+    "lon": 100.58791013499862,
+    "image": "https://picsum.photos/seed/10/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.85432889170694,100.58791013499862",
+    "total_units": 120,
+    "unit_types": [
+      {
+        "type": "3 Bed / 3 Bath Detached",
+        "price_mb": 12.0
+      },
+      {
+        "type": "4 Bed / 4 Bath Detached",
+        "price_mb": 18.0
+      }
+    ],
+    "is_fallback": true
+  },
+  {
+    "id": 11,
+    "developer": "AP",
+    "name": "The Palazzo Srinakarin",
+    "type": "Home",
+    "city": "Bangkok",
+    "price_mb": 30.0,
+    "year": 2018,
+    "lat": 13.6923799,
+    "lon": 100.6542724,
+    "image": "https://picsum.photos/seed/11/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.6923799,100.6542724",
+    "total_units": 127,
+    "unit_types": [
+      {
+        "type": "3 Bed / 3 Bath Detached",
+        "price_mb": 30.0
+      },
+      {
+        "type": "4 Bed / 4 Bath Detached",
+        "price_mb": 45.0
+      }
+    ],
+    "is_fallback": false
+  },
+  {
+    "id": 12,
+    "developer": "AP",
+    "name": "Life Sathorn Sierra",
+    "type": "Condo",
+    "city": "Bangkok",
+    "price_mb": 2.8,
+    "year": 2022,
+    "lat": 13.7172263,
+    "lon": 100.4785922,
+    "image": "https://picsum.photos/seed/12/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.7172263,100.4785922",
+    "total_units": 982,
+    "unit_types": [
+      {
+        "type": "Studio",
+        "price_mb": 2.8
+      },
+      {
+        "type": "1 Bed / 1 Bath",
+        "price_mb": 3.64
+      },
+      {
+        "type": "2 Bed / 2 Bath",
+        "price_mb": 6.16
+      }
+    ],
+    "is_fallback": false
+  },
+  {
+    "id": 13,
+    "developer": "AP",
+    "name": "Aspire Ratchayothin",
+    "type": "Condo",
+    "city": "Bangkok",
+    "price_mb": 2.2,
+    "year": 2024,
+    "lat": 13.607038443287266,
+    "lon": 100.4976547760121,
+    "image": "https://picsum.photos/seed/13/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.607038443287266,100.4976547760121",
+    "total_units": 866,
+    "unit_types": [
+      {
+        "type": "Studio",
+        "price_mb": 2.2
+      },
+      {
+        "type": "1 Bed / 1 Bath",
+        "price_mb": 2.86
+      },
+      {
+        "type": "2 Bed / 2 Bath",
+        "price_mb": 4.84
+      }
+    ],
+    "is_fallback": true
+  },
+  {
+    "id": 14,
+    "developer": "SIRI",
+    "name": "XT Huaykwang",
+    "type": "Condo",
+    "city": "Bangkok",
+    "price_mb": 4.0,
+    "year": 2023,
+    "lat": 13.754466389707206,
+    "lon": 100.58552482938448,
+    "image": "https://picsum.photos/seed/14/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.754466389707206,100.58552482938448",
+    "total_units": 587,
+    "unit_types": [
+      {
+        "type": "Studio",
+        "price_mb": 4.0
+      },
+      {
+        "type": "1 Bed / 1 Bath",
+        "price_mb": 5.2
+      },
+      {
+        "type": "2 Bed / 2 Bath",
+        "price_mb": 8.8
+      }
+    ],
+    "is_fallback": true
+  },
+  {
+    "id": 15,
+    "developer": "SIRI",
+    "name": "XT Phayathai",
+    "type": "Condo",
+    "city": "Bangkok",
+    "price_mb": 5.5,
+    "year": 2022,
+    "lat": 13.7576135,
+    "lon": 100.5391164,
+    "image": "https://picsum.photos/seed/15/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.7576135,100.5391164",
+    "total_units": 683,
+    "unit_types": [
+      {
+        "type": "Studio",
+        "price_mb": 5.5
+      },
+      {
+        "type": "1 Bed / 1 Bath",
+        "price_mb": 7.15
+      },
+      {
+        "type": "2 Bed / 2 Bath",
+        "price_mb": 12.1
+      },
+      {
+        "type": "Penthouse",
+        "price_mb": 24.75
+      }
+    ],
+    "is_fallback": false
+  },
+  {
+    "id": 16,
+    "developer": "SIRI",
+    "name": "The Base Phetchaburi-Thonglor",
+    "type": "Condo",
+    "city": "Bangkok",
+    "price_mb": 3.2,
+    "year": 2021,
+    "lat": 13.893092088294601,
+    "lon": 100.43103016149236,
+    "image": "https://picsum.photos/seed/16/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.893092088294601,100.43103016149236",
+    "total_units": 951,
+    "unit_types": [
+      {
+        "type": "Studio",
+        "price_mb": 3.2
+      },
+      {
+        "type": "1 Bed / 1 Bath",
+        "price_mb": 4.16
+      },
+      {
+        "type": "2 Bed / 2 Bath",
+        "price_mb": 7.04
+      }
+    ],
+    "is_fallback": true
+  },
+  {
+    "id": 17,
+    "developer": "SIRI",
+    "name": "The Line Jatujak-Mochit",
+    "type": "Condo",
+    "city": "Bangkok",
+    "price_mb": 4.5,
+    "year": 2022,
+    "lat": 13.8059632,
+    "lon": 100.5566959,
+    "image": "https://picsum.photos/seed/17/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.8059632,100.5566959",
+    "total_units": 833,
+    "unit_types": [
+      {
+        "type": "Studio",
+        "price_mb": 4.5
+      },
+      {
+        "type": "1 Bed / 1 Bath",
+        "price_mb": 5.85
+      },
+      {
+        "type": "2 Bed / 2 Bath",
+        "price_mb": 9.9
+      }
+    ],
+    "is_fallback": false
+  },
+  {
+    "id": 18,
+    "developer": "SIRI",
+    "name": "The Line Wongsawang",
+    "type": "Condo",
+    "city": "Bangkok",
+    "price_mb": 2.9,
+    "year": 2023,
+    "lat": 13.82316752695992,
+    "lon": 100.43890515110546,
+    "image": "https://picsum.photos/seed/18/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.82316752695992,100.43890515110546",
+    "total_units": 940,
+    "unit_types": [
+      {
+        "type": "Studio",
+        "price_mb": 2.9
+      },
+      {
+        "type": "1 Bed / 1 Bath",
+        "price_mb": 3.77
+      },
+      {
+        "type": "2 Bed / 2 Bath",
+        "price_mb": 6.38
+      }
+    ],
+    "is_fallback": true
+  },
+  {
+    "id": 19,
+    "developer": "SIRI",
+    "name": "Burasiri Pattanakarn",
+    "type": "Home",
+    "city": "Bangkok",
+    "price_mb": 15.0,
+    "year": 2019,
+    "lat": 13.83389831109286,
+    "lon": 100.4230401644779,
+    "image": "https://picsum.photos/seed/19/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.83389831109286,100.4230401644779",
+    "total_units": 138,
+    "unit_types": [
+      {
+        "type": "3 Bed / 3 Bath Detached",
+        "price_mb": 15.0
+      },
+      {
+        "type": "4 Bed / 4 Bath Detached",
+        "price_mb": 22.5
+      }
+    ],
+    "is_fallback": true
+  },
+  {
+    "id": 20,
+    "developer": "SIRI",
+    "name": "Setthasiri Charan-Pinklao",
+    "type": "Home",
+    "city": "Bangkok",
+    "price_mb": 18.0,
+    "year": 2021,
+    "lat": 13.7670574,
+    "lon": 100.4595445,
+    "image": "https://picsum.photos/seed/20/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.7670574,100.4595445",
+    "total_units": 86,
+    "unit_types": [
+      {
+        "type": "3 Bed / 3 Bath Detached",
+        "price_mb": 18.0
+      },
+      {
+        "type": "4 Bed / 4 Bath Detached",
+        "price_mb": 27.0
+      }
+    ],
+    "is_fallback": false
+  },
+  {
+    "id": 21,
+    "developer": "SIRI",
+    "name": "Anasiri Bangyai",
+    "type": "Home",
+    "city": "Nonthaburi",
+    "price_mb": 4.5,
+    "year": 2024,
+    "lat": 13.8518761,
+    "lon": 100.3709642,
+    "image": "https://picsum.photos/seed/21/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.8518761,100.3709642",
+    "total_units": 101,
+    "unit_types": [
+      {
+        "type": "3 Bed / 3 Bath Detached",
+        "price_mb": 4.5
+      },
+      {
+        "type": "4 Bed / 4 Bath Detached",
+        "price_mb": 6.75
+      }
+    ],
+    "is_fallback": false
+  },
+  {
+    "id": 22,
+    "developer": "SIRI",
+    "name": "Narasiri Krungthep Kreetha",
+    "type": "Home",
+    "city": "Bangkok",
+    "price_mb": 50.0,
+    "year": 2019,
+    "lat": 13.7569488,
+    "lon": 100.6638137,
+    "image": "https://picsum.photos/seed/22/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.7569488,100.6638137",
+    "total_units": 89,
+    "unit_types": [
+      {
+        "type": "3 Bed / 3 Bath Detached",
+        "price_mb": 50.0
+      },
+      {
+        "type": "4 Bed / 4 Bath Detached",
+        "price_mb": 75.0
+      }
+    ],
+    "is_fallback": false
+  },
+  {
+    "id": 23,
+    "developer": "SIRI",
+    "name": "Habitia Prime Ratchaphruek",
+    "type": "Home",
+    "city": "Nonthaburi",
+    "price_mb": 6.5,
+    "year": 2025,
+    "lat": 13.781744831951986,
+    "lon": 100.63941123153907,
+    "image": "https://picsum.photos/seed/23/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.781744831951986,100.63941123153907",
+    "total_units": 117,
+    "unit_types": [
+      {
+        "type": "3 Bed / 3 Bath Detached",
+        "price_mb": 6.5
+      },
+      {
+        "type": "4 Bed / 4 Bath Detached",
+        "price_mb": 9.75
+      }
+    ],
+    "is_fallback": true
+  },
+  {
+    "id": 24,
+    "developer": "SIRI",
+    "name": "Siri Place Bangna-Thepharak",
+    "type": "Townhome",
+    "city": "Samut Prakan",
+    "price_mb": 2.5,
+    "year": 2019,
+    "lat": 13.615092607662914,
+    "lon": 100.64591732128844,
+    "image": "https://picsum.photos/seed/24/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.615092607662914,100.64591732128844",
+    "total_units": 278,
+    "unit_types": [
+      {
+        "type": "2 Bed / 2 Bath Townhome",
+        "price_mb": 2.5
+      },
+      {
+        "type": "3 Bed / 3 Bath Townhome",
+        "price_mb": 3.5
+      }
+    ],
+    "is_fallback": true
+  },
+  {
+    "id": 25,
+    "developer": "SIRI",
+    "name": "The Monument Thong Lo",
+    "type": "Condo",
+    "city": "Bangkok",
+    "price_mb": 35.0,
+    "year": 2023,
+    "lat": 13.776977581212744,
+    "lon": 100.43512170014192,
+    "image": "https://picsum.photos/seed/25/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.776977581212744,100.43512170014192",
+    "total_units": 287,
+    "unit_types": [
+      {
+        "type": "Studio",
+        "price_mb": 35.0
+      },
+      {
+        "type": "1 Bed / 1 Bath",
+        "price_mb": 45.5
+      },
+      {
+        "type": "2 Bed / 2 Bath",
+        "price_mb": 77.0
+      },
+      {
+        "type": "Penthouse",
+        "price_mb": 157.5
+      }
+    ],
+    "is_fallback": true
+  },
+  {
+    "id": 26,
+    "developer": "SIRI",
+    "name": "Dcondo Hideaway",
+    "type": "Condo",
+    "city": "Pathum Thani",
+    "price_mb": 1.5,
+    "year": 2023,
+    "lat": 14.0614097,
+    "lon": 100.6116891,
+    "image": "https://picsum.photos/seed/26/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=14.0614097,100.6116891",
+    "total_units": 311,
+    "unit_types": [
+      {
+        "type": "Studio",
+        "price_mb": 1.5
+      },
+      {
+        "type": "1 Bed / 1 Bath",
+        "price_mb": 1.95
+      },
+      {
+        "type": "2 Bed / 2 Bath",
+        "price_mb": 3.3
+      }
+    ],
+    "is_fallback": false
+  },
+  {
+    "id": 27,
+    "developer": "SPALI",
+    "name": "Supalai Veranda Ramkhamhaeng",
+    "type": "Condo",
+    "city": "Bangkok",
+    "price_mb": 2.5,
+    "year": 2020,
+    "lat": 13.850105729651045,
+    "lon": 100.64668524382566,
+    "image": "https://picsum.photos/seed/27/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.850105729651045,100.64668524382566",
+    "total_units": 299,
+    "unit_types": [
+      {
+        "type": "Studio",
+        "price_mb": 2.5
+      },
+      {
+        "type": "1 Bed / 1 Bath",
+        "price_mb": 3.25
+      },
+      {
+        "type": "2 Bed / 2 Bath",
+        "price_mb": 5.5
+      }
+    ],
+    "is_fallback": true
+  },
+  {
+    "id": 28,
+    "developer": "SPALI",
+    "name": "Supalai Wellington",
+    "type": "Condo",
+    "city": "Bangkok",
+    "price_mb": 4.0,
+    "year": 2025,
+    "lat": 13.7664,
+    "lon": 100.5792137,
+    "image": "https://picsum.photos/seed/28/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.7664,100.5792137",
+    "total_units": 617,
+    "unit_types": [
+      {
+        "type": "Studio",
+        "price_mb": 4.0
+      },
+      {
+        "type": "1 Bed / 1 Bath",
+        "price_mb": 5.2
+      },
+      {
+        "type": "2 Bed / 2 Bath",
+        "price_mb": 8.8
+      }
+    ],
+    "is_fallback": false
+  },
+  {
+    "id": 29,
+    "developer": "SPALI",
+    "name": "Supalai Icon Sathorn",
+    "type": "Condo",
+    "city": "Bangkok",
+    "price_mb": 8.0,
+    "year": 2018,
+    "lat": 13.702246653446608,
+    "lon": 100.68739443383448,
+    "image": "https://picsum.photos/seed/29/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.702246653446608,100.68739443383448",
+    "total_units": 996,
+    "unit_types": [
+      {
+        "type": "Studio",
+        "price_mb": 8.0
+      },
+      {
+        "type": "1 Bed / 1 Bath",
+        "price_mb": 10.4
+      },
+      {
+        "type": "2 Bed / 2 Bath",
+        "price_mb": 17.6
+      },
+      {
+        "type": "Penthouse",
+        "price_mb": 36.0
+      }
+    ],
+    "is_fallback": true
+  },
+  {
+    "id": 30,
+    "developer": "SPALI",
+    "name": "Supalai Loft Ratchada-Wongsawang",
+    "type": "Condo",
+    "city": "Bangkok",
+    "price_mb": 2.8,
+    "year": 2018,
+    "lat": 13.698969208546096,
+    "lon": 100.67730149371046,
+    "image": "https://picsum.photos/seed/30/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.698969208546096,100.67730149371046",
+    "total_units": 583,
+    "unit_types": [
+      {
+        "type": "Studio",
+        "price_mb": 2.8
+      },
+      {
+        "type": "1 Bed / 1 Bath",
+        "price_mb": 3.64
+      },
+      {
+        "type": "2 Bed / 2 Bath",
+        "price_mb": 6.16
+      }
+    ],
+    "is_fallback": true
+  },
+  {
+    "id": 31,
+    "developer": "SPALI",
+    "name": "Supalai Park Ekkamai-Ramindra",
+    "type": "Condo",
+    "city": "Bangkok",
+    "price_mb": 2.2,
+    "year": 2018,
+    "lat": 13.863951484666154,
+    "lon": 100.5392075926137,
+    "image": "https://picsum.photos/seed/31/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.863951484666154,100.5392075926137",
+    "total_units": 595,
+    "unit_types": [
+      {
+        "type": "Studio",
+        "price_mb": 2.2
+      },
+      {
+        "type": "1 Bed / 1 Bath",
+        "price_mb": 2.86
+      },
+      {
+        "type": "2 Bed / 2 Bath",
+        "price_mb": 4.84
+      }
+    ],
+    "is_fallback": true
+  },
+  {
+    "id": 32,
+    "developer": "SPALI",
+    "name": "Supalai Pride Bangna-Lat Krabang",
+    "type": "Home",
+    "city": "Samut Prakan",
+    "price_mb": 4.5,
+    "year": 2019,
+    "lat": 13.862882739351013,
+    "lon": 100.58586451248098,
+    "image": "https://picsum.photos/seed/32/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.862882739351013,100.58586451248098",
+    "total_units": 123,
+    "unit_types": [
+      {
+        "type": "3 Bed / 3 Bath Detached",
+        "price_mb": 4.5
+      },
+      {
+        "type": "4 Bed / 4 Bath Detached",
+        "price_mb": 6.75
+      }
+    ],
+    "is_fallback": true
+  },
+  {
+    "id": 33,
+    "developer": "SPALI",
+    "name": "Supalai Bella Rama 2",
+    "type": "Townhome",
+    "city": "Bangkok",
+    "price_mb": 2.0,
+    "year": 2021,
+    "lat": 13.75534924065716,
+    "lon": 100.68164587511156,
+    "image": "https://picsum.photos/seed/33/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.75534924065716,100.68164587511156",
+    "total_units": 283,
+    "unit_types": [
+      {
+        "type": "2 Bed / 2 Bath Townhome",
+        "price_mb": 2.0
+      },
+      {
+        "type": "3 Bed / 3 Bath Townhome",
+        "price_mb": 2.8
+      }
+    ],
+    "is_fallback": true
+  },
+  {
+    "id": 34,
+    "developer": "SPALI",
+    "name": "Supalai Elegance Borommaratchachonnani",
+    "type": "Home",
+    "city": "Bangkok",
+    "price_mb": 12.0,
+    "year": 2022,
+    "lat": 13.81805377039807,
+    "lon": 100.63098197916185,
+    "image": "https://picsum.photos/seed/34/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.81805377039807,100.63098197916185",
+    "total_units": 56,
+    "unit_types": [
+      {
+        "type": "3 Bed / 3 Bath Detached",
+        "price_mb": 12.0
+      },
+      {
+        "type": "4 Bed / 4 Bath Detached",
+        "price_mb": 18.0
+      }
+    ],
+    "is_fallback": true
+  },
+  {
+    "id": 35,
+    "developer": "SPALI",
+    "name": "Supalai Premier Samsen-Rajawat",
+    "type": "Condo",
+    "city": "Bangkok",
+    "price_mb": 5.0,
+    "year": 2018,
+    "lat": 13.697759976060887,
+    "lon": 100.43832587307115,
+    "image": "https://picsum.photos/seed/35/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.697759976060887,100.43832587307115",
+    "total_units": 610,
+    "unit_types": [
+      {
+        "type": "Studio",
+        "price_mb": 5.0
+      },
+      {
+        "type": "1 Bed / 1 Bath",
+        "price_mb": 6.5
+      },
+      {
+        "type": "2 Bed / 2 Bath",
+        "price_mb": 11.0
+      }
+    ],
+    "is_fallback": true
+  },
+  {
+    "id": 36,
+    "developer": "SPALI",
+    "name": "Supalai City Resort Charan 91",
+    "type": "Condo",
+    "city": "Bangkok",
+    "price_mb": 1.9,
+    "year": 2018,
+    "lat": 13.743884583124865,
+    "lon": 100.69888490837491,
+    "image": "https://picsum.photos/seed/36/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.743884583124865,100.69888490837491",
+    "total_units": 661,
+    "unit_types": [
+      {
+        "type": "Studio",
+        "price_mb": 1.9
+      },
+      {
+        "type": "1 Bed / 1 Bath",
+        "price_mb": 2.47
+      },
+      {
+        "type": "2 Bed / 2 Bath",
+        "price_mb": 4.18
+      }
+    ],
+    "is_fallback": true
+  },
+  {
+    "id": 37,
+    "developer": "SC",
+    "name": "Saladaeng One",
+    "type": "Condo",
+    "city": "Bangkok",
+    "price_mb": 15.0,
+    "year": 2020,
+    "lat": 13.7263395,
+    "lon": 100.5411978,
+    "image": "https://picsum.photos/seed/37/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.7263395,100.5411978",
+    "total_units": 714,
+    "unit_types": [
+      {
+        "type": "Studio",
+        "price_mb": 15.0
+      },
+      {
+        "type": "1 Bed / 1 Bath",
+        "price_mb": 19.5
+      },
+      {
+        "type": "2 Bed / 2 Bath",
+        "price_mb": 33.0
+      },
+      {
+        "type": "Penthouse",
+        "price_mb": 67.5
+      }
+    ],
+    "is_fallback": false
+  },
+  {
+    "id": 38,
+    "developer": "SC",
+    "name": "Beatniq Sukhumvit 32",
+    "type": "Condo",
+    "city": "Bangkok",
+    "price_mb": 12.0,
+    "year": 2021,
+    "lat": 13.7258705,
+    "lon": 100.5754497,
+    "image": "https://picsum.photos/seed/38/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.7258705,100.5754497",
+    "total_units": 519,
+    "unit_types": [
+      {
+        "type": "Studio",
+        "price_mb": 12.0
+      },
+      {
+        "type": "1 Bed / 1 Bath",
+        "price_mb": 15.6
+      },
+      {
+        "type": "2 Bed / 2 Bath",
+        "price_mb": 26.4
+      },
+      {
+        "type": "Penthouse",
+        "price_mb": 54.0
+      }
+    ],
+    "is_fallback": false
+  },
+  {
+    "id": 39,
+    "developer": "SC",
+    "name": "28 Chidlom",
+    "type": "Condo",
+    "city": "Bangkok",
+    "price_mb": 14.0,
+    "year": 2024,
+    "lat": 13.746839,
+    "lon": 100.5438412,
+    "image": "https://picsum.photos/seed/39/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.746839,100.5438412",
+    "total_units": 624,
+    "unit_types": [
+      {
+        "type": "Studio",
+        "price_mb": 14.0
+      },
+      {
+        "type": "1 Bed / 1 Bath",
+        "price_mb": 18.2
+      },
+      {
+        "type": "2 Bed / 2 Bath",
+        "price_mb": 30.8
+      },
+      {
+        "type": "Penthouse",
+        "price_mb": 63.0
+      }
+    ],
+    "is_fallback": false
+  },
+  {
+    "id": 40,
+    "developer": "SC",
+    "name": "Centric Ratchayothin",
+    "type": "Condo",
+    "city": "Bangkok",
+    "price_mb": 4.5,
+    "year": 2019,
+    "lat": 13.675781565882122,
+    "lon": 100.4261728702128,
+    "image": "https://picsum.photos/seed/40/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.675781565882122,100.4261728702128",
+    "total_units": 683,
+    "unit_types": [
+      {
+        "type": "Studio",
+        "price_mb": 4.5
+      },
+      {
+        "type": "1 Bed / 1 Bath",
+        "price_mb": 5.85
+      },
+      {
+        "type": "2 Bed / 2 Bath",
+        "price_mb": 9.9
+      }
+    ],
+    "is_fallback": true
+  },
+  {
+    "id": 41,
+    "developer": "SC",
+    "name": "Chambers Onnut Station",
+    "type": "Condo",
+    "city": "Bangkok",
+    "price_mb": 3.0,
+    "year": 2020,
+    "lat": 13.780369144382044,
+    "lon": 100.48397743314112,
+    "image": "https://picsum.photos/seed/41/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.780369144382044,100.48397743314112",
+    "total_units": 339,
+    "unit_types": [
+      {
+        "type": "Studio",
+        "price_mb": 3.0
+      },
+      {
+        "type": "1 Bed / 1 Bath",
+        "price_mb": 3.9
+      },
+      {
+        "type": "2 Bed / 2 Bath",
+        "price_mb": 6.6
+      }
+    ],
+    "is_fallback": true
+  },
+  {
+    "id": 42,
+    "developer": "SC",
+    "name": "Venue Flow Tiwanon-Rangsit",
+    "type": "Home",
+    "city": "Pathum Thani",
+    "price_mb": 5.5,
+    "year": 2022,
+    "lat": 13.9921618,
+    "lon": 100.5434322,
+    "image": "https://picsum.photos/seed/42/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.9921618,100.5434322",
+    "total_units": 146,
+    "unit_types": [
+      {
+        "type": "3 Bed / 3 Bath Detached",
+        "price_mb": 5.5
+      },
+      {
+        "type": "4 Bed / 4 Bath Detached",
+        "price_mb": 8.25
+      }
+    ],
+    "is_fallback": false
+  },
+  {
+    "id": 43,
+    "developer": "SC",
+    "name": "Grand Bangkok Boulevard Rama 9",
+    "type": "Home",
+    "city": "Bangkok",
+    "price_mb": 25.0,
+    "year": 2020,
+    "lat": 13.756055,
+    "lon": 100.7016905,
+    "image": "https://picsum.photos/seed/43/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.756055,100.7016905",
+    "total_units": 86,
+    "unit_types": [
+      {
+        "type": "3 Bed / 3 Bath Detached",
+        "price_mb": 25.0
+      },
+      {
+        "type": "4 Bed / 4 Bath Detached",
+        "price_mb": 37.5
+      }
+    ],
+    "is_fallback": false
+  },
+  {
+    "id": 44,
+    "developer": "SC",
+    "name": "Bangkok Boulevard Signature Sathorn-Ratchaphruek",
+    "type": "Home",
+    "city": "Bangkok",
+    "price_mb": 20.0,
+    "year": 2019,
+    "lat": 13.618434222514262,
+    "lon": 100.41631773946422,
+    "image": "https://picsum.photos/seed/44/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.618434222514262,100.41631773946422",
+    "total_units": 126,
+    "unit_types": [
+      {
+        "type": "3 Bed / 3 Bath Detached",
+        "price_mb": 20.0
+      },
+      {
+        "type": "4 Bed / 4 Bath Detached",
+        "price_mb": 30.0
+      }
+    ],
+    "is_fallback": true
+  },
+  {
+    "id": 45,
+    "developer": "SC",
+    "name": "Pave Ramintra-Wongwaen",
+    "type": "Home",
+    "city": "Bangkok",
+    "price_mb": 4.8,
+    "year": 2023,
+    "lat": 13.849258034881515,
+    "lon": 100.4971927561546,
+    "image": "https://picsum.photos/seed/45/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.849258034881515,100.4971927561546",
+    "total_units": 148,
+    "unit_types": [
+      {
+        "type": "3 Bed / 3 Bath Detached",
+        "price_mb": 4.8
+      },
+      {
+        "type": "4 Bed / 4 Bath Detached",
+        "price_mb": 7.2
+      }
+    ],
+    "is_fallback": true
+  },
+  {
+    "id": 46,
+    "developer": "SC",
+    "name": "V Compound Tiwanon-Rangsit",
+    "type": "Townhome",
+    "city": "Pathum Thani",
+    "price_mb": 2.5,
+    "year": 2020,
+    "lat": 13.9954466,
+    "lon": 100.5424702,
+    "image": "https://picsum.photos/seed/46/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.9954466,100.5424702",
+    "total_units": 127,
+    "unit_types": [
+      {
+        "type": "2 Bed / 2 Bath Townhome",
+        "price_mb": 2.5
+      },
+      {
+        "type": "3 Bed / 3 Bath Townhome",
+        "price_mb": 3.5
+      }
+    ],
+    "is_fallback": false
+  },
+  {
+    "id": 47,
+    "developer": "LH",
+    "name": "The Bangkok Sathorn",
+    "type": "Condo",
+    "city": "Bangkok",
+    "price_mb": 18.0,
+    "year": 2019,
+    "lat": 13.7181941,
+    "lon": 100.520421,
+    "image": "https://picsum.photos/seed/47/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.7181941,100.520421",
+    "total_units": 712,
+    "unit_types": [
+      {
+        "type": "Studio",
+        "price_mb": 18.0
+      },
+      {
+        "type": "1 Bed / 1 Bath",
+        "price_mb": 23.4
+      },
+      {
+        "type": "2 Bed / 2 Bath",
+        "price_mb": 39.6
+      },
+      {
+        "type": "Penthouse",
+        "price_mb": 81.0
+      }
+    ],
+    "is_fallback": false
+  },
+  {
+    "id": 48,
+    "developer": "LH",
+    "name": "The Room Sathorn-St.Louis",
+    "type": "Condo",
+    "city": "Bangkok",
+    "price_mb": 8.5,
+    "year": 2020,
+    "lat": 13.7074639,
+    "lon": 100.5262025,
+    "image": "https://picsum.photos/seed/48/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.7074639,100.5262025",
+    "total_units": 974,
+    "unit_types": [
+      {
+        "type": "Studio",
+        "price_mb": 8.5
+      },
+      {
+        "type": "1 Bed / 1 Bath",
+        "price_mb": 11.05
+      },
+      {
+        "type": "2 Bed / 2 Bath",
+        "price_mb": 18.7
+      },
+      {
+        "type": "Penthouse",
+        "price_mb": 38.25
+      }
+    ],
+    "is_fallback": false
+  },
+  {
+    "id": 49,
+    "developer": "LH",
+    "name": "The Room Sukhumvit 69",
+    "type": "Condo",
+    "city": "Bangkok",
+    "price_mb": 6.5,
+    "year": 2024,
+    "lat": 13.763205522157577,
+    "lon": 100.49009752782018,
+    "image": "https://picsum.photos/seed/49/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.763205522157577,100.49009752782018",
+    "total_units": 996,
+    "unit_types": [
+      {
+        "type": "Studio",
+        "price_mb": 6.5
+      },
+      {
+        "type": "1 Bed / 1 Bath",
+        "price_mb": 8.45
+      },
+      {
+        "type": "2 Bed / 2 Bath",
+        "price_mb": 14.3
+      },
+      {
+        "type": "Penthouse",
+        "price_mb": 29.25
+      }
+    ],
+    "is_fallback": true
+  },
+  {
+    "id": 50,
+    "developer": "LH",
+    "name": "The Key Sathorn-Charoenraj",
+    "type": "Condo",
+    "city": "Bangkok",
+    "price_mb": 3.5,
+    "year": 2019,
+    "lat": 13.730749348643638,
+    "lon": 100.64822471659804,
+    "image": "https://picsum.photos/seed/50/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.730749348643638,100.64822471659804",
+    "total_units": 388,
+    "unit_types": [
+      {
+        "type": "Studio",
+        "price_mb": 3.5
+      },
+      {
+        "type": "1 Bed / 1 Bath",
+        "price_mb": 4.55
+      },
+      {
+        "type": "2 Bed / 2 Bath",
+        "price_mb": 7.7
+      }
+    ],
+    "is_fallback": true
+  },
+  {
+    "id": 51,
+    "developer": "LH",
+    "name": "Mantana Bangna-Wongwaen",
+    "type": "Home",
+    "city": "Samut Prakan",
+    "price_mb": 10.0,
+    "year": 2020,
+    "lat": 13.70338132770729,
+    "lon": 100.57591071005618,
+    "image": "https://picsum.photos/seed/51/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.70338132770729,100.57591071005618",
+    "total_units": 138,
+    "unit_types": [
+      {
+        "type": "3 Bed / 3 Bath Detached",
+        "price_mb": 10.0
+      },
+      {
+        "type": "4 Bed / 4 Bath Detached",
+        "price_mb": 15.0
+      }
+    ],
+    "is_fallback": true
+  },
+  {
+    "id": 52,
+    "developer": "LH",
+    "name": "Vive Rama 9",
+    "type": "Home",
+    "city": "Bangkok",
+    "price_mb": 28.0,
+    "year": 2019,
+    "lat": 13.7396032,
+    "lon": 100.6673705,
+    "image": "https://picsum.photos/seed/52/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.7396032,100.6673705",
+    "total_units": 100,
+    "unit_types": [
+      {
+        "type": "3 Bed / 3 Bath Detached",
+        "price_mb": 28.0
+      },
+      {
+        "type": "4 Bed / 4 Bath Detached",
+        "price_mb": 42.0
+      }
+    ],
+    "is_fallback": false
+  },
+  {
+    "id": 53,
+    "developer": "LH",
+    "name": "Nantawan Rama 9-New Krungthepkreetha",
+    "type": "Home",
+    "city": "Bangkok",
+    "price_mb": 40.0,
+    "year": 2018,
+    "lat": 13.7576031,
+    "lon": 100.6914886,
+    "image": "https://picsum.photos/seed/53/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.7576031,100.6914886",
+    "total_units": 121,
+    "unit_types": [
+      {
+        "type": "3 Bed / 3 Bath Detached",
+        "price_mb": 40.0
+      },
+      {
+        "type": "4 Bed / 4 Bath Detached",
+        "price_mb": 60.0
+      }
+    ],
+    "is_fallback": false
+  },
+  {
+    "id": 54,
+    "developer": "LH",
+    "name": "Villaggio Bangna",
+    "type": "Townhome",
+    "city": "Samut Prakan",
+    "price_mb": 2.5,
+    "year": 2019,
+    "lat": 13.6396055,
+    "lon": 100.8494021,
+    "image": "https://picsum.photos/seed/54/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.6396055,100.8494021",
+    "total_units": 172,
+    "unit_types": [
+      {
+        "type": "2 Bed / 2 Bath Townhome",
+        "price_mb": 2.5
+      },
+      {
+        "type": "3 Bed / 3 Bath Townhome",
+        "price_mb": 3.5
+      }
+    ],
+    "is_fallback": false
+  },
+  {
+    "id": 55,
+    "developer": "LH",
+    "name": "Indy Bangna-Ramkhamhaeng 2",
+    "type": "Townhome",
+    "city": "Bangkok",
+    "price_mb": 3.0,
+    "year": 2024,
+    "lat": 13.6646333,
+    "lon": 100.6844033,
+    "image": "https://picsum.photos/seed/55/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.6646333,100.6844033",
+    "total_units": 223,
+    "unit_types": [
+      {
+        "type": "2 Bed / 2 Bath Townhome",
+        "price_mb": 3.0
+      },
+      {
+        "type": "3 Bed / 3 Bath Townhome",
+        "price_mb": 4.2
+      }
+    ],
+    "is_fallback": false
+  },
+  {
+    "id": 56,
+    "developer": "LH",
+    "name": "Chaiyapruek Ramintra-Phrayasurain",
+    "type": "Home",
+    "city": "Bangkok",
+    "price_mb": 6.0,
+    "year": 2018,
+    "lat": 13.8375214,
+    "lon": 100.7056968,
+    "image": "https://picsum.photos/seed/56/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.8375214,100.7056968",
+    "total_units": 52,
+    "unit_types": [
+      {
+        "type": "3 Bed / 3 Bath Detached",
+        "price_mb": 6.0
+      },
+      {
+        "type": "4 Bed / 4 Bath Detached",
+        "price_mb": 9.0
+      }
+    ],
+    "is_fallback": false
+  },
+  {
+    "id": 57,
+    "developer": "PSH",
+    "name": "Chapter One Eco Ratchada-Huai Khwang",
+    "type": "Condo",
+    "city": "Bangkok",
+    "price_mb": 2.8,
+    "year": 2023,
+    "lat": 13.624382232237593,
+    "lon": 100.48559452132022,
+    "image": "https://picsum.photos/seed/57/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.624382232237593,100.48559452132022",
+    "total_units": 465,
+    "unit_types": [
+      {
+        "type": "Studio",
+        "price_mb": 2.8
+      },
+      {
+        "type": "1 Bed / 1 Bath",
+        "price_mb": 3.64
+      },
+      {
+        "type": "2 Bed / 2 Bath",
+        "price_mb": 6.16
+      }
+    ],
+    "is_fallback": true
+  },
+  {
+    "id": 58,
+    "developer": "PSH",
+    "name": "Chapter One Flow Bangpo",
+    "type": "Condo",
+    "city": "Bangkok",
+    "price_mb": 2.5,
+    "year": 2018,
+    "lat": 13.651911191952925,
+    "lon": 100.45395993097587,
+    "image": "https://picsum.photos/seed/58/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.651911191952925,100.45395993097587",
+    "total_units": 907,
+    "unit_types": [
+      {
+        "type": "Studio",
+        "price_mb": 2.5
+      },
+      {
+        "type": "1 Bed / 1 Bath",
+        "price_mb": 3.25
+      },
+      {
+        "type": "2 Bed / 2 Bath",
+        "price_mb": 5.5
+      }
+    ],
+    "is_fallback": true
+  },
+  {
+    "id": 59,
+    "developer": "PSH",
+    "name": "Plum Condo Central Station Phase 2",
+    "type": "Condo",
+    "city": "Nonthaburi",
+    "price_mb": 1.5,
+    "year": 2022,
+    "lat": 13.638102675437151,
+    "lon": 100.41856875325274,
+    "image": "https://picsum.photos/seed/59/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.638102675437151,100.41856875325274",
+    "total_units": 303,
+    "unit_types": [
+      {
+        "type": "Studio",
+        "price_mb": 1.5
+      },
+      {
+        "type": "1 Bed / 1 Bath",
+        "price_mb": 1.95
+      },
+      {
+        "type": "2 Bed / 2 Bath",
+        "price_mb": 3.3
+      }
+    ],
+    "is_fallback": true
+  },
+  {
+    "id": 60,
+    "developer": "PSH",
+    "name": "The Tree Sukhumvit 71-Ekamai",
+    "type": "Condo",
+    "city": "Bangkok",
+    "price_mb": 2.2,
+    "year": 2019,
+    "lat": 13.76508807142898,
+    "lon": 100.4191627314298,
+    "image": "https://picsum.photos/seed/60/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.76508807142898,100.4191627314298",
+    "total_units": 644,
+    "unit_types": [
+      {
+        "type": "Studio",
+        "price_mb": 2.2
+      },
+      {
+        "type": "1 Bed / 1 Bath",
+        "price_mb": 2.86
+      },
+      {
+        "type": "2 Bed / 2 Bath",
+        "price_mb": 4.84
+      }
+    ],
+    "is_fallback": true
+  },
+  {
+    "id": 61,
+    "developer": "PSH",
+    "name": "The Palm Pattanakarn",
+    "type": "Home",
+    "city": "Bangkok",
+    "price_mb": 12.0,
+    "year": 2020,
+    "lat": 13.684526655437862,
+    "lon": 100.62547283517236,
+    "image": "https://picsum.photos/seed/61/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.684526655437862,100.62547283517236",
+    "total_units": 80,
+    "unit_types": [
+      {
+        "type": "3 Bed / 3 Bath Detached",
+        "price_mb": 12.0
+      },
+      {
+        "type": "4 Bed / 4 Bath Detached",
+        "price_mb": 18.0
+      }
+    ],
+    "is_fallback": true
+  },
+  {
+    "id": 62,
+    "developer": "PSH",
+    "name": "Patio Rama 2",
+    "type": "Townhome",
+    "city": "Bangkok",
+    "price_mb": 3.5,
+    "year": 2019,
+    "lat": 13.6647624,
+    "lon": 100.4662402,
+    "image": "https://picsum.photos/seed/62/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.6647624,100.4662402",
+    "total_units": 91,
+    "unit_types": [
+      {
+        "type": "2 Bed / 2 Bath Townhome",
+        "price_mb": 3.5
+      },
+      {
+        "type": "3 Bed / 3 Bath Townhome",
+        "price_mb": 4.9
+      }
+    ],
+    "is_fallback": false
+  },
+  {
+    "id": 63,
+    "developer": "PSH",
+    "name": "Passorn Pride Rama 5-Sirindhorn",
+    "type": "Home",
+    "city": "Nonthaburi",
+    "price_mb": 5.0,
+    "year": 2022,
+    "lat": 13.8096701,
+    "lon": 100.4822481,
+    "image": "https://picsum.photos/seed/63/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.8096701,100.4822481",
+    "total_units": 57,
+    "unit_types": [
+      {
+        "type": "3 Bed / 3 Bath Detached",
+        "price_mb": 5.0
+      },
+      {
+        "type": "4 Bed / 4 Bath Detached",
+        "price_mb": 7.5
+      }
+    ],
+    "is_fallback": false
+  },
+  {
+    "id": 64,
+    "developer": "PSH",
+    "name": "Baan Pruksa Rangsit-Klong 3",
+    "type": "Townhome",
+    "city": "Pathum Thani",
+    "price_mb": 1.2,
+    "year": 2019,
+    "lat": 14.0470915,
+    "lon": 100.6824408,
+    "image": "https://picsum.photos/seed/64/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=14.0470915,100.6824408",
+    "total_units": 187,
+    "unit_types": [
+      {
+        "type": "2 Bed / 2 Bath Townhome",
+        "price_mb": 1.2
+      },
+      {
+        "type": "3 Bed / 3 Bath Townhome",
+        "price_mb": 1.68
+      }
+    ],
+    "is_fallback": false
+  },
+  {
+    "id": 65,
+    "developer": "PSH",
+    "name": "The Reserve Sukhumvit 61",
+    "type": "Condo",
+    "city": "Bangkok",
+    "price_mb": 10.0,
+    "year": 2023,
+    "lat": 13.7296724,
+    "lon": 100.5840251,
+    "image": "https://picsum.photos/seed/65/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.7296724,100.5840251",
+    "total_units": 251,
+    "unit_types": [
+      {
+        "type": "Studio",
+        "price_mb": 10.0
+      },
+      {
+        "type": "1 Bed / 1 Bath",
+        "price_mb": 13.0
+      },
+      {
+        "type": "2 Bed / 2 Bath",
+        "price_mb": 22.0
+      },
+      {
+        "type": "Penthouse",
+        "price_mb": 45.0
+      }
+    ],
+    "is_fallback": false
+  },
+  {
+    "id": 66,
+    "developer": "PSH",
+    "name": "Urbano Rajavithi",
+    "type": "Condo",
+    "city": "Bangkok",
+    "price_mb": 4.5,
+    "year": 2019,
+    "lat": 13.689163882642822,
+    "lon": 100.50701841980211,
+    "image": "https://picsum.photos/seed/66/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.689163882642822,100.50701841980211",
+    "total_units": 506,
+    "unit_types": [
+      {
+        "type": "Studio",
+        "price_mb": 4.5
+      },
+      {
+        "type": "1 Bed / 1 Bath",
+        "price_mb": 5.85
+      },
+      {
+        "type": "2 Bed / 2 Bath",
+        "price_mb": 9.9
+      }
+    ],
+    "is_fallback": true
+  },
+  {
+    "id": 67,
+    "developer": "QH",
+    "name": "Q Sukhumvit",
+    "type": "Condo",
+    "city": "Bangkok",
+    "price_mb": 25.0,
+    "year": 2023,
+    "lat": 13.7338401,
+    "lon": 100.5650732,
+    "image": "https://picsum.photos/seed/67/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.7338401,100.5650732",
+    "total_units": 840,
+    "unit_types": [
+      {
+        "type": "Studio",
+        "price_mb": 25.0
+      },
+      {
+        "type": "1 Bed / 1 Bath",
+        "price_mb": 32.5
+      },
+      {
+        "type": "2 Bed / 2 Bath",
+        "price_mb": 55.0
+      },
+      {
+        "type": "Penthouse",
+        "price_mb": 112.5
+      }
+    ],
+    "is_fallback": false
+  },
+  {
+    "id": 68,
+    "developer": "QH",
+    "name": "Q Asoke",
+    "type": "Condo",
+    "city": "Bangkok",
+    "price_mb": 8.0,
+    "year": 2024,
+    "lat": 13.7483044,
+    "lon": 100.5627548,
+    "image": "https://picsum.photos/seed/68/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.7483044,100.5627548",
+    "total_units": 768,
+    "unit_types": [
+      {
+        "type": "Studio",
+        "price_mb": 8.0
+      },
+      {
+        "type": "1 Bed / 1 Bath",
+        "price_mb": 10.4
+      },
+      {
+        "type": "2 Bed / 2 Bath",
+        "price_mb": 17.6
+      },
+      {
+        "type": "Penthouse",
+        "price_mb": 36.0
+      }
+    ],
+    "is_fallback": false
+  },
+  {
+    "id": 69,
+    "developer": "QH",
+    "name": "Casa Condo Ratchada-Ratchaphruek",
+    "type": "Condo",
+    "city": "Bangkok",
+    "price_mb": 2.0,
+    "year": 2023,
+    "lat": 13.685216552861409,
+    "lon": 100.64083543460919,
+    "image": "https://picsum.photos/seed/69/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.685216552861409,100.64083543460919",
+    "total_units": 975,
+    "unit_types": [
+      {
+        "type": "Studio",
+        "price_mb": 2.0
+      },
+      {
+        "type": "1 Bed / 1 Bath",
+        "price_mb": 2.6
+      },
+      {
+        "type": "2 Bed / 2 Bath",
+        "price_mb": 4.4
+      }
+    ],
+    "is_fallback": true
+  },
+  {
+    "id": 70,
+    "developer": "QH",
+    "name": "Q House Avenue Ratchaphruek-Rama 5",
+    "type": "Home",
+    "city": "Nonthaburi",
+    "price_mb": 15.0,
+    "year": 2018,
+    "lat": 13.8181427,
+    "lon": 100.4184889,
+    "image": "https://picsum.photos/seed/70/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.8181427,100.4184889",
+    "total_units": 54,
+    "unit_types": [
+      {
+        "type": "3 Bed / 3 Bath Detached",
+        "price_mb": 15.0
+      },
+      {
+        "type": "4 Bed / 4 Bath Detached",
+        "price_mb": 22.5
+      }
+    ],
+    "is_fallback": false
+  },
+  {
+    "id": 71,
+    "developer": "QH",
+    "name": "Q Prime Sukhumvit 77",
+    "type": "Townhome",
+    "city": "Bangkok",
+    "price_mb": 6.5,
+    "year": 2024,
+    "lat": 13.7041501,
+    "lon": 100.6338806,
+    "image": "https://picsum.photos/seed/71/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.7041501,100.6338806",
+    "total_units": 292,
+    "unit_types": [
+      {
+        "type": "2 Bed / 2 Bath Townhome",
+        "price_mb": 6.5
+      },
+      {
+        "type": "3 Bed / 3 Bath Townhome",
+        "price_mb": 9.1
+      }
+    ],
+    "is_fallback": false
+  },
+  {
+    "id": 72,
+    "developer": "QH",
+    "name": "Casa Premium Rama 2",
+    "type": "Home",
+    "city": "Bangkok",
+    "price_mb": 7.0,
+    "year": 2018,
+    "lat": 13.80413381187913,
+    "lon": 100.54701663885336,
+    "image": "https://picsum.photos/seed/72/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.80413381187913,100.54701663885336",
+    "total_units": 49,
+    "unit_types": [
+      {
+        "type": "3 Bed / 3 Bath Detached",
+        "price_mb": 7.0
+      },
+      {
+        "type": "4 Bed / 4 Bath Detached",
+        "price_mb": 10.5
+      }
+    ],
+    "is_fallback": true
+  },
+  {
+    "id": 73,
+    "developer": "QH",
+    "name": "Gusto Townhome Suksawat 26",
+    "type": "Townhome",
+    "city": "Bangkok",
+    "price_mb": 2.8,
+    "year": 2022,
+    "lat": 13.741116596797713,
+    "lon": 100.51983554374507,
+    "image": "https://picsum.photos/seed/73/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.741116596797713,100.51983554374507",
+    "total_units": 181,
+    "unit_types": [
+      {
+        "type": "2 Bed / 2 Bath Townhome",
+        "price_mb": 2.8
+      },
+      {
+        "type": "3 Bed / 3 Bath Townhome",
+        "price_mb": 3.92
+      }
+    ],
+    "is_fallback": true
+  },
+  {
+    "id": 74,
+    "developer": "QH",
+    "name": "Laddarom Elegance Rama 2",
+    "type": "Home",
+    "city": "Bangkok",
+    "price_mb": 20.0,
+    "year": 2020,
+    "lat": 13.625309,
+    "lon": 100.3964092,
+    "image": "https://picsum.photos/seed/74/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.625309,100.3964092",
+    "total_units": 134,
+    "unit_types": [
+      {
+        "type": "3 Bed / 3 Bath Detached",
+        "price_mb": 20.0
+      },
+      {
+        "type": "4 Bed / 4 Bath Detached",
+        "price_mb": 30.0
+      }
+    ],
+    "is_fallback": false
+  },
+  {
+    "id": 75,
+    "developer": "QH",
+    "name": "Prukpirom Regent Ratchaphruek",
+    "type": "Home",
+    "city": "Nonthaburi",
+    "price_mb": 35.0,
+    "year": 2018,
+    "lat": 13.645330980993796,
+    "lon": 100.68174033302785,
+    "image": "https://picsum.photos/seed/75/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.645330980993796,100.68174033302785",
+    "total_units": 94,
+    "unit_types": [
+      {
+        "type": "3 Bed / 3 Bath Detached",
+        "price_mb": 35.0
+      },
+      {
+        "type": "4 Bed / 4 Bath Detached",
+        "price_mb": 52.5
+      }
+    ],
+    "is_fallback": true
+  },
+  {
+    "id": 76,
+    "developer": "QH",
+    "name": "Casa City Donmueang",
+    "type": "Townhome",
+    "city": "Bangkok",
+    "price_mb": 3.2,
+    "year": 2023,
+    "lat": 13.733482461761689,
+    "lon": 100.6250484020409,
+    "image": "https://picsum.photos/seed/76/400/250",
+    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=13.733482461761689,100.6250484020409",
+    "total_units": 111,
+    "unit_types": [
+      {
+        "type": "2 Bed / 2 Bath Townhome",
+        "price_mb": 3.2
+      },
+      {
+        "type": "3 Bed / 3 Bath Townhome",
+        "price_mb": 4.48
+      }
+    ],
+    "is_fallback": true
+  }
+]
